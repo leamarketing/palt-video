@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PALT Videoer</title>
+<style>
+:root {
+  --bg: #0f1a2e;
+  --card: #1a2740;
+  --text: #e8edf4;
+  --dim: #8899b0;
+  --accent: #3b8beb;
+  --accent-hover: #5aa0f0;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  padding: 2rem 1rem;
+}
+.wrap {
+  max-width: 800px;
+  margin: 0 auto;
+}
+h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+.subtitle {
+  color: var(--dim);
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+}
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+a.card {
+  display: block;
+  background: var(--card);
+  border-radius: 10px;
+  padding: 1.2rem 1.5rem;
+  text-decoration: none;
+  color: var(--text);
+  transition: background 0.15s, transform 0.1s;
+}
+a.card:hover {
+  background: #223350;
+  transform: translateY(-1px);
+}
+.card-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.3rem;
+}
+.card-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+.card-desc {
+  color: var(--dim);
+  font-size: 0.85rem;
+  margin-top: 0.3rem;
+}
+footer {
+  margin-top: 3rem;
+  text-align: center;
+  color: var(--dim);
+  font-size: 0.8rem;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>PALT Videoer</h1>
+  <p class="subtitle">Polar Arena Land Trust: videoer for arealinnspillene til Nordreisa kommune</p>
+
+  <div class="grid">
+    <a class="card" href="p01-sandnes-fjord-camping/">
+      <div class="card-label">P01</div>
+      <div class="card-title">Sandnes Fjord Camping</div>
+      <div class="card-desc">Dronevideo med stemme (16:9)</div>
+    </a>
+
+    <a class="card" href="p01-mobil/">
+      <div class="card-label">P01 Mobil</div>
+      <div class="card-title">Sandnes Fjord Camping</div>
+      <div class="card-desc">Dronevideo med stemme (9:16, mobilformat)</div>
+    </a>
+
+    <a class="card" href="p05-rovdas-minihus/">
+      <div class="card-label">P05</div>
+      <div class="card-title">Rovdas minihus, 8 enheter</div>
+      <div class="card-desc">Småhjem i Rovdas</div>
+    </a>
+
+    <a class="card" href="p10-kvannes-byggetrinn-1/">
+      <div class="card-label">P10</div>
+      <div class="card-title">Kvænnes byggetrinn 1</div>
+      <div class="card-desc">Kvænnes Eco-Park, første byggetrinn</div>
+    </a>
+
+    <a class="card" href="p12-ny-vei-inn-og-ut/">
+      <div class="card-label">P12</div>
+      <div class="card-title">Ny vei inn og ut</div>
+      <div class="card-desc">Ny infrastruktur og veitilgang</div>
+    </a>
+
+    <a class="card" href="energi2050-vindkraft/">
+      <div class="card-label">Energi2050</div>
+      <div class="card-title">Vindkraftdebatten</div>
+      <div class="card-desc">Forum 1. desember 2026</div>
+    </a>
+
+    <a class="card" href="roguski-solblokkering/">
+      <div class="card-label">Roguski</div>
+      <div class="card-title">Forbud mot å blokkere sola</div>
+      <div class="card-desc">James Roguski, 17. november 2026 (kortversjon)</div>
+    </a>
+  </div>
+
+  <footer>PALT / Polar Arena Land Trust</footer>
+</div>
+</body>
+</html>

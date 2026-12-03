@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>P05: Rovdas minihus, 8 enheter - PALT</title>
+<style>
+:root {
+  --bg: #0f1a2e;
+  --card: #1a2740;
+  --text: #e8edf4;
+  --dim: #8899b0;
+  --accent: #3b8beb;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  padding: 2rem 1rem;
+}
+.wrap {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.back {
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 0.9rem;
+  display: inline-block;
+  margin-bottom: 1.5rem;
+}
+.back:hover { text-decoration: underline; }
+h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+.desc {
+  color: var(--dim);
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+}
+.player {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #000;
+}
+.player iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.link-box {
+  margin-top: 1.5rem;
+  background: var(--card);
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  font-size: 0.85rem;
+}
+.link-box span {
+  color: var(--dim);
+  display: block;
+  margin-bottom: 0.3rem;
+}
+.link-box a {
+  color: var(--accent);
+  word-break: break-all;
+}
+footer {
+  margin-top: 3rem;
+  text-align: center;
+  color: var(--dim);
+  font-size: 0.8rem;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../">&larr; Alle videoer</a>
+  <h1>P05: Rovdas minihus, 8 enheter</h1>
+  <p class="desc">Småhjem i Rovdas</p>
+  <div class="player">
+    <iframe src="https://iframe.mediadelivery.net/embed/814736/af4c332c-2b6f-4aed-987b-46c9c33397aa?autoplay=false&preload=false"
+            loading="lazy" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture"
+            allowfullscreen></iframe>
+  </div>
+  <div class="link-box">
+    <span>Direkte lenke (kan sendes):</span>
+    <a href="https://iframe.mediadelivery.net/play/814736/af4c332c-2b6f-4aed-987b-46c9c33397aa" target="_blank" rel="noopener">
+      https://iframe.mediadelivery.net/play/814736/af4c332c-2b6f-4aed-987b-46c9c33397aa
+    </a>
+  </div>
+  <footer>PALT / Polar Arena Land Trust</footer>
+</div>
+</body>
+</html>
